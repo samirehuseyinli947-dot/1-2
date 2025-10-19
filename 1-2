@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int x;
+    cout << "ədəd daxil edin: ";
+    cin >> x;
+    if (x>0)
+        cout << "ədəd müsbətdir";
+     else if(x<0)
+        cout << "ədəd mənfidir";
+    else
+        cout << "ədəd sıfırdır";
+    
+}
